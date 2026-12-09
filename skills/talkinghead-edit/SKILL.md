@@ -5,6 +5,8 @@ description: "End-to-end talking-head video editing for Scott: preserve original
 
 # Talking-head edit
 
+By [Scott at SCTCamp](https://sctcamp.com/en/about). Install the [full video project](https://github.com/scotti1i/talking-head-video-factory#readme) for its scripts and runtime.
+
 ## xiaolin 模板（默认视觉包装，2026-09-03 起）
 
 **开工必读（2026-09-07 起，不读不许写分镜）**：`$FACTORY/docs/xiaolin-taste.md`（判断手册：目标观感 / 参照成片 / 拒绝清单 / 结构上限 / 编排判断 / 审片清单 / 停机规则）+ `$FACTORY/docs/exemplars/`（三条已验收成片的分镜与抽帧条；新 job 的 `project.md` 必须写一句「模仿哪一条、哪里不同」）。出处：2026-09-05 Codex 用同一仓库同一 skill 过了全部门禁，片子仍被判不合格——门禁只查结构，判断在手册里。

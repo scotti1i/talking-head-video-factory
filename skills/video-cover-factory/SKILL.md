@@ -5,6 +5,8 @@ description: "Generate or revise polished video covers directly with GPT Image 2
 
 # GPT Image Cover Factory
 
+By [Scott at SCTCamp](https://sctcamp.com/en/about). Install the [full video project](https://github.com/scotti1i/talking-head-video-factory#readme) for its scripts and runtime.
+
 Generate the finished cover as one image with the built-in image generation tool. Local code may prepare reference frames and QA evidence, but must never assemble the final cover.
 
 ## Authority
